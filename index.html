@@ -1,0 +1,2250 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<!-- AI was used in the production of this project. Victoria Moore. December 16, 2026. -->
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ink & Pink Studios | Victoria Moore</title>
+
+
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+
+
+:root {
+
+  --hot: #981c4b;
+
+  --ink: #f2e8ed;
+
+  --muted: #c1aab5;
+
+  --line: #64152f;
+
+}
+
+
+
+* { box-sizing: border-box; }
+
+
+
+html {
+
+  scroll-behavior: smooth;
+
+  min-height: 100%;
+
+  background-color: #050505;
+
+  background-image: url("https://raw.githubusercontent.com/victoriacrazy771-collab/Background/main/Untitled_Artwork.png");
+
+  background-position: center;
+
+  background-size: cover;
+
+  background-repeat: no-repeat;
+
+  background-attachment: fixed;
+
+}
+
+
+
+body {
+
+  margin: 0;
+
+  min-height: 100vh;
+
+  background: transparent;
+
+  color: var(--ink);
+
+  font-family: 'DM Sans', sans-serif;
+
+}
+
+
+
+.site-header {
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 20;
+
+  background: rgba(8,5,7,.97);
+
+  border-bottom: 2px solid #68132f;
+
+  box-shadow: 0 5px 24px rgba(0,0,0,.45);
+
+  backdrop-filter: blur(14px);
+
+}
+
+
+
+.header-inner {
+
+  max-width: 1200px;
+
+  margin: auto;
+
+  padding: 16px 24px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 20px;
+
+}
+
+
+
+.brand {
+
+  font-family: 'Cormorant Garamond',serif;
+
+  font-size: 29px;
+
+  font-weight: 700;
+
+  color: #f4e9ee;
+
+  white-space: nowrap;
+
+  text-decoration: none;
+
+}
+
+
+
+.brand span { color: #c12863; }
+
+
+
+.nav {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 7px;
+
+  justify-content: flex-end;
+
+}
+
+
+
+.nav button {
+
+  border: 1px solid transparent;
+
+  background: transparent;
+
+  font-family: inherit;
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  padding: 9px 11px;
+
+  border-radius: 999px;
+
+  cursor: pointer;
+
+  color: #d9c5ce;
+
+}
+
+
+
+.nav button:hover,
+
+.nav button.active {
+
+  background: #68132f;
+
+  border-color: #a52b55;
+
+  color: white;
+
+}
+
+
+
+main {
+
+  max-width: 1200px;
+
+  margin: auto;
+
+  padding: 54px 24px 90px;
+
+}
+
+
+
+.page {
+
+  display: none;
+
+  animation: fadeIn .35s ease;
+
+}
+
+
+
+.page.active { display: block; }
+
+
+
+@keyframes fadeIn {
+
+  from { opacity: 0; transform: translateY(8px); }
+
+  to { opacity: 1; transform: translateY(0); }
+
+}
+
+
+
+.eyebrow {
+
+  text-transform: uppercase;
+
+  letter-spacing: .22em;
+
+  font-size: 11px;
+
+  font-weight: 700;
+
+  color: #c12863;
+
+}
+
+
+
+h1,h2,h3 {
+
+  font-family: 'Cormorant Garamond',serif;
+
+  color: #d7a3b8;
+
+}
+
+
+
+h1 {
+
+  font-size: clamp(44px,7vw,76px);
+
+  line-height: .98;
+
+  margin: 12px 0 18px;
+
+  color: #b52b5d;
+
+}
+
+
+
+h2 {
+
+  font-size: 36px;
+
+  margin: 0 0 12px;
+
+  color: #d1a0b3;
+
+}
+
+
+
+h3 {
+
+  font-size: 25px;
+
+  margin: 0 0 8px;
+
+}
+
+
+
+.lead {
+
+  font-size: 17px;
+
+  line-height: 1.8;
+
+  color: #c1aab5;
+
+  max-width: 760px;
+
+}
+
+
+
+.hero {
+
+  display: grid;
+
+  grid-template-columns: 1.35fr .8fr;
+
+  gap: 38px;
+
+  align-items: center;
+
+  min-height: 65vh;
+
+}
+
+
+
+.hero-panel {
+
+  background: linear-gradient(145deg,rgba(35,19,27,.98),rgba(23,13,18,.98) 65%,rgba(15,10,13,.98));
+
+  border: 1px solid #68132f;
+
+  border-radius: 28px;
+
+  padding: 34px;
+
+  box-shadow: 0 18px 45px rgba(0,0,0,.42);
+
+}
+
+
+
+.portrait-placeholder {
+
+  aspect-ratio: 4/5;
+
+  border: 1px dashed #a52b55;
+
+  border-radius: 24px;
+
+  background: linear-gradient(160deg,#321020,#190810 75%,#10080d);
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  text-align: center;
+
+  padding: 25px;
+
+  color: #d18aa5;
+
+  font-family: 'Cormorant Garamond',serif;
+
+  font-size: 24px;
+
+  overflow: hidden;
+
+}
+
+
+
+.portrait-placeholder img {
+
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+
+}
+
+
+
+.button {
+
+  display: inline-block;
+
+  margin-top: 15px;
+
+  background: #68132f;
+
+  color: white;
+
+  padding: 12px 20px;
+
+  border-radius: 999px;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  border: 1px solid #a52b55;
+
+  cursor: pointer;
+
+}
+
+
+
+.button:hover { background: #981c4b; }
+
+
+
+.page-heading {
+
+  padding: 25px 28px 28px;
+
+  border: 1px solid rgba(104,19,47,.95);
+
+  border-radius: 22px;
+
+  background: rgba(24,14,19,.97);
+
+  box-shadow: 0 10px 28px rgba(0,0,0,.3);
+
+  margin-bottom: 28px;
+
+}
+
+
+
+.subnav {
+
+  display: flex;
+
+  gap: 9px;
+
+  flex-wrap: wrap;
+
+  margin: 22px 0 32px;
+
+}
+
+
+
+.subnav button {
+
+  border: 1px solid #68132f;
+
+  background: #160d12;
+
+  color: #d18aa5;
+
+  padding: 10px 16px;
+
+  border-radius: 999px;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  font-family: inherit;
+
+}
+
+
+
+.subnav button:hover,
+
+.subnav button.active {
+
+  background: #68132f;
+
+  border-color: #a52b55;
+
+  color: white;
+
+}
+
+
+
+.section,
+
+.subsection {
+
+  padding: 26px 28px;
+
+  margin-bottom: 30px;
+
+  border: 1px solid rgba(104,19,47,.95);
+
+  border-radius: 22px;
+
+  background: rgba(24,14,19,.97);
+
+  box-shadow: 0 10px 28px rgba(0,0,0,.3);
+
+}
+
+
+
+.section {
+
+  margin-bottom: 42px;
+
+  scroll-margin-top: 120px;
+
+}
+
+
+
+.section-intro {
+
+  color: #c1aab5;
+
+  line-height: 1.7;
+
+  max-width: 760px;
+
+}
+
+
+
+.project-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(3,1fr);
+
+  gap: 18px;
+
+  margin-top: 20px;
+
+}
+
+
+
+.project-card {
+
+  background: #171015;
+
+  border: 1px solid #4d142b;
+
+  border-radius: 18px;
+
+  overflow: hidden;
+
+  box-shadow: 0 8px 24px rgba(0,0,0,.28);
+
+}
+
+
+
+.project-image {
+
+  aspect-ratio: 4/3;
+
+  background: linear-gradient(135deg,#321020,#190810 75%,#10080d);
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  color: #d18aa5;
+
+  font-family: 'Cormorant Garamond',serif;
+
+  font-size: 21px;
+
+  text-align: center;
+
+  padding: 15px;
+
+  border-bottom: 1px solid #4d142b;
+
+  overflow: hidden;
+
+}
+
+
+
+.project-image img {
+
+  width: 100%;
+
+  height: 100%;
+
+  display: block;
+
+  object-fit: contain;
+
+  background-color: #10080d;
+
+}
+
+
+
+.project-image a {
+
+  color: #f2e8ed;
+
+  text-decoration: none;
+
+  font-family: 'DM Sans',sans-serif;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  padding: 12px 18px;
+
+  border: 1px solid #a52b55;
+
+  border-radius: 999px;
+
+  background: #68132f;
+
+}
+
+
+
+.project-image a:hover { background: #981c4b; }
+
+
+
+.project-copy { padding: 17px; }
+
+
+
+.project-copy p {
+
+  font-size: 13px;
+
+  line-height: 1.65;
+
+  color: #bda8b1;
+
+  margin: 0;
+
+}
+
+
+
+
+
+/* WEB DESIGN PROJECT PREVIEWS */
+
+.web-project-image {
+
+  aspect-ratio: 16/10;
+
+  overflow: hidden;
+
+  background: #10080d;
+
+  border-bottom: 1px solid #4d142b;
+
+}
+
+
+
+.web-project-image img {
+
+  width: 100%;
+
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  object-position: top center;
+
+  transition: transform .3s ease;
+
+}
+
+
+
+.web-project-image:hover img { transform: scale(1.025); }
+
+
+
+.web-project-links {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 10px;
+
+  margin-top: 16px;
+
+}
+
+
+
+.web-link {
+
+  display: inline-block;
+
+  background: #68132f;
+
+  color: #f2e8ed;
+
+  text-decoration: none;
+
+  border: 1px solid #a52b55;
+
+  border-radius: 999px;
+
+  padding: 10px 15px;
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  transition: background .2s ease;
+
+}
+
+
+
+.web-link:hover { background: #981c4b; }
+
+
+
+footer {
+
+  border-top: 1px solid #68132f;
+
+  background: rgba(8,5,7,.98);
+
+  padding: 25px 24px;
+
+  text-align: center;
+
+  color: #c18a9f;
+
+  font-size: 12px;
+
+}
+
+/* AI-assisted: Styles the social media links in the footer to match the portfolio design. */
+.social-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+  margin-bottom: 16px;
+}
+
+.social-links a {
+  display: inline-block;
+  color: #f2e8ed;
+  text-decoration: none;
+  background: #68132f;
+  border: 1px solid #a52b55;
+  border-radius: 999px;
+  padding: 9px 14px;
+  font-size: 12px;
+  font-weight: 700;
+  transition: background .2s ease;
+}
+
+.social-links a:hover {
+  background: #981c4b;
+}
+
+
+
+
+@media(max-width:850px) {
+
+  .header-inner {
+
+    align-items: flex-start;
+
+    flex-direction: column;
+
+  }
+
+  .nav { justify-content: flex-start; }
+
+  .hero { grid-template-columns: 1fr; min-height: auto; }
+
+  .project-grid { grid-template-columns: repeat(2,1fr); }
+
+}
+
+
+
+@media(max-width:560px) {
+
+  main { padding: 35px 17px 65px; }
+
+  .header-inner { padding: 14px 17px; }
+
+  .page-heading,.section,.subsection { padding: 20px 17px; }
+
+  .nav button { font-size: 11px; padding: 8px 9px; }
+
+  .project-grid { grid-template-columns: 1fr; }
+
+}
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+
+<header class="site-header">
+
+<div class="header-inner">
+
+<a class="brand" href="#" onclick="showPage('about');return false;">Ink <span>&</span> Pink Studios</a>
+
+<!-- AI-assisted: Main navigation connecting the portfolio sections. -->
+<nav class="nav">
+
+<button class="active" onclick="showPage('about',this)">About Me</button>
+
+<button onclick="showPage('graphic-design',this)">Graphic Design</button>
+
+<button onclick="showPage('makeup',this)">Makeup</button>
+
+<button onclick="showPage('art',this)">Art</button>
+
+<button onclick="showPage('fiber-arts',this)">Fiber Arts</button>
+
+<button onclick="showPage('marketing',this)">Marketing & Strategy</button>
+
+<button onclick="showPage('web-design',this)">Web Design</button>
+
+<button onclick="showPage('writing',this)">Writing</button>
+
+</nav>
+
+</div>
+
+</header>
+
+
+
+<main>
+
+
+
+<!-- ABOUT ME -->
+
+
+
+<div class="page active" id="about">
+
+<section class="hero">
+
+<div class="hero-panel">
+
+<div class="eyebrow">Welcome to my creative world</div>
+
+<h1>Hi, I'm Victoria.</h1>
+
+<p class="lead">
+
+I'm a Digital Media & Design student at the University of Connecticut,
+
+concentrating in Digital Media Business Strategies.
+
+I love bringing creative ideas to life through design,
+
+illustration, marketing, and storytelling.
+
+</p>
+
+<p class="lead">
+
+This portfolio is a collection of the things I make and the ideas behind them—
+
+from graphic design and web projects to traditional art,
+
+makeup, and fiber arts.
+
+</p>
+
+<button class="button" onclick="showPage('graphic-design')">Explore My Work</button>
+
+</div>
+
+
+
+<div class="portrait-placeholder">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796797853/IMG_7475.heic" alt="Portfolio portrait">
+
+</div>
+
+</section>
+
+
+
+<section class="section">
+
+<div class="eyebrow">A little about me</div>
+
+<h2>Creativity in Every Form.</h2>
+
+<p class="section-intro">
+
+I've loved making things since I was young.
+
+Art has always been a way for me to express myself,
+
+and studying digital media has helped me combine that creativity
+
+with design thinking, communication, and strategy.
+
+I enjoy experimenting with different mediums and learning
+
+new ways to connect with an audience.
+
+</p>
+
+</section>
+
+</div>
+
+
+
+
+
+<!-- GRAPHIC DESIGN -->
+
+
+
+<div class="page" id="graphic-design">
+
+<header class="page-heading">
+
+<div class="eyebrow">Selected creative work</div>
+
+<h1>Graphic Design</h1>
+
+<p class="lead">A collection of visual communication projects, creative layouts, and digital design experiments.</p>
+
+</header>
+
+
+
+<!-- AI-assisted: Secondary navigation for switching between categories within this portfolio section. -->
+<nav class="subnav">
+
+<button class="active" onclick="showSubsection('indesign',this)">InDesign</button>
+
+<button onclick="showSubsection('photoshop',this)">Photoshop</button>
+
+<button onclick="showSubsection('illustrator',this)">Illustrator</button>
+
+</nav>
+
+
+
+<div id="indesign" class="subsection">
+
+<h2>InDesign</h2>
+
+<p class="section-intro">A menu designed in Adobe InDesign, featuring layout and typography.</p>
+
+<div class="project-grid">
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796802118/Screenshot_2026-12-09_at_2.41.51_AM.png" alt="Screenshot of the InDesign menu project">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Menu Design</h3>
+
+<p>A restaurant menu designed in InDesign.</p>
+
+<!-- AI-assisted: Project link styled as a button to open the InDesign PDF. -->
+<div class="web-project-links">
+
+<a class="web-link" href="https://github.com/victoriacrazy771-collab/menu/blob/main/Moore_Menu.pdf" target="_blank" rel="noopener">View InDesign Project ↗</a>
+
+</div>
+
+</div>
+
+</article>
+
+</div>
+
+</div>
+
+
+
+<div id="photoshop" class="subsection" hidden>
+
+<h2>Photoshop</h2>
+
+<p class="section-intro">Photo editing, retouching, compositing, and image-making.</p>
+
+<div class="project-grid">
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://raw.githubusercontent.com/victoriacrazy771-collab/Queen-Poster-Photoshop/main/Queenposter.jpg" alt="Queen promotional poster">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Queen Poster</h3>
+
+<p>A promotional poster for Queen.</p>
+
+</div>
+
+</article>
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://raw.githubusercontent.com/victoriacrazy771-collab/Queen-Album-Photoshop/main/Moore_PSProject_Album.jpg" alt="Queen album cover">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Queen Album Cover</h3>
+
+<p>An album cover design for Queen.</p>
+
+</div>
+
+</article>
+
+</div>
+
+</div>
+
+
+
+<div id="illustrator" class="subsection" hidden>
+
+<h2>Illustrator</h2>
+
+<p class="section-intro">Vector illustration, logos, and promotional design.</p>
+
+<div class="project-grid">
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://raw.githubusercontent.com/victoriacrazy771-collab/Gov-Ball-Banner-Illustrator-/main/2_Promo_VictoriaMoore_Banner_RevisedFinal.jpg" alt="Governors Ball banner">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Governors Ball Banner</h3>
+
+<p>A promotional banner for Governors Ball.</p>
+
+</div>
+
+</article>
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://raw.githubusercontent.com/victoriacrazy771-collab/Gov-Ball-Social-illustrator-/main/2_Promo_VictoriaMoore_SocialMedia_RevisedFinal.jpg" alt="Governors Ball promotional poster">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Governors Ball Poster</h3>
+
+<p>A colorful event poster promoting Governors Ball.</p>
+
+</div>
+
+</article>
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796792367/Moore_BrandID_Primary_Logo.png" alt="Pretty Pink Cosmetics primary logo">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Pretty Pink Cosmetics — Primary Logo</h3>
+
+<p>The main logo for a fictional cosmetics brand.</p>
+
+</div>
+
+</article>
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796792699/Moore_BrandID_Print_Flyer.png" alt="Pretty Pink Cosmetics promotional flyer">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Promotional Flyer</h3>
+
+<p>A cosmetics sale flyer advertising discounted products.</p>
+
+</div>
+
+</article>
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796792670/Moore_BrandID_Sticker_Sheet.png" alt="Pretty Pink Cosmetics sticker sheet">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Sticker Sheet</h3>
+
+<p>Branded stickers featuring cosmetics and product illustrations.</p>
+
+</div>
+
+</article>
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796792655/Moore_BrandID_Secondary_Logo.png" alt="Pretty Pink Cosmetics secondary logo">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Secondary Logo</h3>
+
+<p>An alternate logo for Pretty Pink Cosmetics.</p>
+
+</div>
+
+</article>
+
+
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+<!-- MAKEUP -->
+
+
+
+<div class="page" id="makeup">
+
+<header class="page-heading">
+
+<div class="eyebrow">Beauty & creativity</div>
+
+<h1>Makeup</h1>
+
+<p class="lead">Makeup looks, creative face designs, and beauty experiments.</p>
+
+</header>
+
+
+
+<!-- AI-assisted: Secondary navigation for switching between categories within this portfolio section. -->
+<nav class="subnav">
+
+<button class="active" onclick="showSubsection('everyday-glam',this)">Everyday / Glam Makeup</button>
+
+<button onclick="showSubsection('sfx-unique',this)">SFX / Unique Makeup</button>
+
+</nav>
+
+
+
+<div id="everyday-glam" class="subsection">
+
+<h2>Everyday / Glam Makeup</h2>
+
+<p class="section-intro">Everyday looks and glam makeup.</p>
+
+<div class="project-grid">
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796797182/IMG_8700_2.jpg" alt="Everyday and glam makeup">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Everyday / Glam Look</h3>
+
+<p>A makeup look featuring personal style and beauty techniques.</p>
+
+</div>
+
+</article>
+
+</div>
+
+</div>
+
+
+
+<div id="sfx-unique" class="subsection" hidden>
+
+<h2>SFX / Unique Makeup</h2>
+
+<p class="section-intro">Special effects, horror-inspired looks, and creative makeup.</p>
+
+<div class="project-grid">
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796797163/IMG_8701_2.jpg" alt="Special effects horror makeup">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Horror Makeup</h3>
+
+<p>A horror-inspired special effects makeup look.</p>
+
+</div>
+
+</article>
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796797153/IMG_8702_2.jpg" alt="Creative special effects makeup">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Special Effects Makeup</h3>
+
+<p>An experimental makeup look with creative effects.</p>
+
+</div>
+
+</article>
+
+
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+<!-- ART -->
+
+
+
+<div class="page" id="art">
+
+<header class="page-heading">
+
+<div class="eyebrow">Illustration & fine art</div>
+
+<h1>Art</h1>
+
+<p class="lead">Original characters, fan art, sketches, and traditional artwork.</p>
+
+</header>
+
+
+
+<!-- AI-assisted: Secondary navigation for switching between categories within this portfolio section. -->
+<nav class="subnav">
+
+<button class="active" onclick="showSubsection('digital-art',this)">Digital Art</button>
+
+<button onclick="showSubsection('traditional-art',this)">Traditional Art</button>
+
+<button onclick="showSubsection('paintings',this)">Paintings</button>
+
+</nav>
+
+
+
+<!-- DIGITAL ART -->
+
+
+
+<div id="digital-art" class="subsection">
+
+<h2>Digital Art</h2>
+
+<p class="section-intro">Digital illustrations, character art, and fan art created in Procreate.</p>
+
+<div class="project-grid">
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://raw.githubusercontent.com/victoriacrazy771-collab/NightCrawler-digital-Art-/main/Untitled_Artwork.jpg" alt="Nightcrawler digital illustration">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Nightcrawler</h3>
+
+<p>A digital illustration of Nightcrawler from X-Men.</p>
+
+</div>
+
+</article>
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://raw.githubusercontent.com/victoriacrazy771-collab/Nightwing-Digital-Art/main/Untitled_Artwork%202.png" alt="Nightwing digital illustration">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Nightwing</h3>
+
+<p>A digital fan art portrait of Nightwing.</p>
+
+</div>
+
+</article>
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://raw.githubusercontent.com/victoriacrazy771-collab/Batman-digital-art/main/Untitled_Artwork%203.png" alt="Batman digital illustration">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Batman</h3>
+
+<p>A digital fan art portrait of Batman.</p>
+
+</div>
+
+</article>
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://raw.githubusercontent.com/victoriacrazy771-collab/Pink-heart-Back-ground-with-person-digital-art/main/Untitled_Artwork%204.png" alt="Digital portrait with a pink heart background">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Portrait in Pink</h3>
+
+<p>A digital portrait set against a pink heart background.</p>
+
+</div>
+
+</article>
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://raw.githubusercontent.com/victoriacrazy771-collab/Three-Person-Digital-art/main/Untitled_Artwork%202.jpg" alt="Three-person digital illustration">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Three-Person Illustration</h3>
+
+<p>A digital illustration featuring three characters.</p>
+
+</div>
+
+</article>
+
+
+
+</div>
+
+</div>
+
+
+
+<!-- TRADITIONAL ART -->
+
+
+
+<div id="traditional-art" class="subsection" hidden>
+
+<h2>Traditional Art</h2>
+
+<p class="section-intro">Traditional drawings and sketchbook work.</p>
+
+<div class="project-grid">
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796797133/IMG_8706_2.jpg" alt="Traditional drawing">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Traditional Drawing</h3>
+
+<p>A hand-drawn piece from my traditional art collection.</p>
+
+</div>
+
+</article>
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796797122/IMG_8707_2.jpg" alt="Traditional drawing">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Traditional Drawing</h3>
+
+<p>A hand-drawn piece from my traditional art collection.</p>
+
+</div>
+
+</article>
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796797143/IMG_8705_2.jpg" alt="Traditional drawing">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Traditional Drawing</h3>
+
+<p>A hand-drawn piece from my traditional art collection.</p>
+
+</div>
+
+</article>
+
+
+
+</div>
+
+</div>
+
+
+
+<!-- PAINTINGS -->
+
+
+
+<div id="paintings" class="subsection" hidden>
+
+<h2>Paintings</h2>
+
+<p class="section-intro">Painted artwork and experiments with color.</p>
+
+<div class="project-grid">
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796799499/IMG_8710.jpg" alt="Painting one">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Painting 1</h3>
+
+<p>An original painting.</p>
+
+</div>
+
+</article>
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796799483/IMG_8709.jpg" alt="Painting two">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Painting 2</h3>
+
+<p>An original painting.</p>
+
+</div>
+
+</article>
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796799470/IMG_8708.jpg" alt="Painting three">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Painting 3</h3>
+
+<p>An original painting.</p>
+
+</div>
+
+</article>
+
+
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+<!-- FIBER ARTS -->
+
+
+
+<div class="page" id="fiber-arts">
+
+<header class="page-heading">
+
+<div class="eyebrow">Made by hand</div>
+
+<h1>Fiber Arts</h1>
+
+<p class="lead">Handmade projects, yarn, and creative experiments.</p>
+
+</header>
+
+
+
+<!-- AI-assisted: Secondary navigation for switching between categories within this portfolio section. -->
+<nav class="subnav">
+
+<button class="active" onclick="showSubsection('knitting',this)">Knitting</button>
+
+<button onclick="showSubsection('crochet',this)">Crochet</button>
+
+</nav>
+
+
+
+<!-- KNITTING -->
+
+
+
+<div id="knitting" class="subsection">
+
+<h2>Knitting</h2>
+
+<p class="section-intro">Handmade knitted accessories and projects.</p>
+
+<div class="project-grid">
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796799700/IMG_8718.jpg" alt="Hand-knitted hooded scarf">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Hooded Scarf</h3>
+
+<p>A handmade knitted hooded scarf.</p>
+
+</div>
+
+</article>
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796799685/IMG_8717.jpg" alt="Knitted scrap yarn project">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Scrap Yarn Project</h3>
+
+<p>A knitted project made using leftover yarn.</p>
+
+</div>
+
+</article>
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796799672/IMG_8715.jpg" alt="Hand-knitted project">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Knitted Piece</h3>
+
+<p>A handmade knitted creation.</p>
+
+</div>
+
+</article>
+
+
+
+</div>
+
+</div>
+
+
+
+<!-- CROCHET -->
+
+
+
+<div id="crochet" class="subsection" hidden>
+
+<h2>Crochet</h2>
+
+<p class="section-intro">Handmade crochet projects, accessories, and blankets.</p>
+
+<div class="project-grid">
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796795057/Fluffy_Maltese_in_Pink_Crochet_Skirt.png" alt="Maltese wearing a pink crochet skirt">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Pink Crochet Pet Skirt</h3>
+
+<p>A handmade pink crochet outfit for a Maltese.</p>
+
+</div>
+
+</article>
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796797556/rainbow_blanket_separate.png" alt="Rainbow crochet blanket">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Rainbow Blanket</h3>
+
+<p>A colorful handmade crochet blanket.</p>
+
+</div>
+
+</article>
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796797567/purple_blue_blanket_separate.png" alt="Purple and blue crochet blanket">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Purple & Blue Blanket</h3>
+
+<p>A crochet blanket in shades of purple and blue.</p>
+
+</div>
+
+</article>
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796799710/IMG_8716.jpg" alt="Crochet project">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Crochet Project</h3>
+
+<p>A handmade crochet creation.</p>
+
+</div>
+
+</article>
+
+
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+<!-- MARKETING & STRATEGY -->
+
+
+
+<div class="page" id="marketing">
+
+<header class="page-heading">
+
+<div class="eyebrow">Creative thinking</div>
+
+<h1>Marketing & Strategy</h1>
+
+<p class="lead">Projects in branding, communication, and creative strategy.</p>
+
+</header>
+
+
+
+<div class="section">
+
+
+
+<div class="project-grid">
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796802075/Screenshot_2026-12-09_at_2.41.06_AM.png" alt="Screenshot of the campaign strategy presentation">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Campaign Strategy</h3>
+
+<p>A presentation exploring a creative marketing concept.</p>
+
+<!-- AI-assisted: Project link styled as a button to open the campaign strategy PDF. -->
+<div class="web-project-links">
+
+<a class="web-link" href="https://github.com/victoriacrazy771-collab/We-all-wear-make-strategies-talk/blob/main/Pink%20and%20Cream%20Cute%20Illustration%20Makeup%20Tips%20Presentation-2.pdf" target="_blank" rel="noopener">View Campaign Strategy PDF ↗</a>
+
+</div>
+
+</div>
+
+</article>
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796795973/4A74023C-AA35-4680-9B88-803CA18A5DBE-L0-001.png" alt="Blue gemstone rings product photography">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Blue Gemstone Rings</h3>
+
+<p>Blue gemstone rings photographed together.</p>
+
+</div>
+
+</article>
+
+
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796796173/5DBC8A04-EA0F-4F37-BBEB-29B592DAEC9F-L0-001.png" alt="Statement jewelry photographed with a pink ice cream cone">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Statement Jewelry Styling</h3>
+
+<p>A statement ring photographed with a playful pink ice cream prop.</p>
+
+</div>
+
+</article>
+
+
+
+</div>
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<!-- WEB DESIGN -->
+
+
+
+<div class="page" id="web-design">
+
+<header class="page-heading">
+
+<div class="eyebrow">Digital experiences</div>
+
+<h1>Web Design</h1>
+
+<p class="lead">Websites and digital experiences shaped by layout, usability, and visual identity.</p>
+
+</header>
+
+
+
+<div class="section">
+
+
+
+<div class="project-grid">
+
+
+
+<article class="project-card">
+
+<div class="web-project-image">
+
+<a href="https://victoriacrazy771-collab.github.io/Butterfly-portfolio/" target="_blank" rel="noopener">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796800928/Screenshot_2026-12-09_at_2.22.02_AM.png" alt="Screenshot preview of The Butterfly Garden website">
+
+</a>
+
+</div>
+
+<div class="project-copy">
+
+<h3>The Butterfly Garden</h3>
+
+<p>A product showcase website designed using HTML and CSS, featuring a Flexbox layout, product cards, butterfly imagery, and a highlighted special offer.</p>
+
+<div class="web-project-links">
+
+<a class="web-link" href="https://victoriacrazy771-collab.github.io/Butterfly-portfolio/" target="_blank" rel="noopener">View Live Website ↗</a>
+
+<a class="web-link" href="https://github.com/victoriacrazy771-collab/Butterfly-portfolio" target="_blank" rel="noopener">View Code ↗</a>
+
+</div>
+
+</div>
+
+</article>
+
+
+
+<article class="project-card">
+
+<div class="web-project-image">
+
+<a href="https://victoriacrazy771-collab.github.io/Billy-Joel-portfolio/" target="_blank" rel="noopener">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796801021/Screenshot_2026-12-09_at_2.23.27_AM.png" alt="Screenshot preview of Billy Joel The Man With A Piano website">
+
+</a>
+
+</div>
+
+<div class="project-copy">
+
+<h3>Billy Joel – The Man With A Piano</h3>
+
+<p>A multi-section informational website dedicated to Billy Joel, featuring custom navigation, background imagery, a poetry section, biographical content, and a selected discography.</p>
+
+<div class="web-project-links">
+
+<a class="web-link" href="https://victoriacrazy771-collab.github.io/Billy-Joel-portfolio/" target="_blank" rel="noopener">View Live Website ↗</a>
+
+<a class="web-link" href="https://github.com/victoriacrazy771-collab/Billy-Joel-portfolio" target="_blank" rel="noopener">View Code ↗</a>
+
+</div>
+
+</div>
+
+</article>
+
+
+
+</div>
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<!-- WRITING -->
+
+
+
+<div class="page" id="writing">
+
+<header class="page-heading">
+
+<div class="eyebrow">Words & ideas</div>
+
+<h1>Writing</h1>
+
+<p class="lead">Written work, reflections, and creative ideas.</p>
+
+</header>
+
+
+
+<div class="section">
+
+
+
+<div class="project-grid">
+
+<article class="project-card">
+
+<div class="project-image">
+
+<img src="https://res.cloudinary.com/aiajk8qw/image/upload/v1796801570/Screenshot_2026-12-09_at_2.32.43_AM.png" alt="Preview of featured essay">
+
+</div>
+
+<div class="project-copy">
+
+<h3>Featured Essay</h3>
+
+<p>An original written piece featured in my writing portfolio.</p>
+
+<!-- AI-assisted: Project link styled as a button to open the full essay. -->
+<div class="web-project-links">
+
+<a class="web-link" href="https://docs.google.com/document/d/1t1bn-KP_B6ZU3cRYCTcdtW3aN2ir-OcL7T2lk3wW4sQ/edit?usp=sharing" target="_blank" rel="noopener">Read Full Essay ↗</a>
+
+</div>
+
+</div>
+
+</article>
+
+</div>
+
+
+
+</div>
+
+
+
+</main>
+
+
+
+<footer>
+  <!-- AI-assisted: Added clickable links to the makeup Instagram, art Instagram, and art TikTok profiles. -->
+  <div class="social-links">
+    <a href="https://www.instagram.com/makeupandtori/" target="_blank" rel="noopener">Makeup Instagram</a>
+    <a href="https://www.instagram.com/inkandpinkstudios/" target="_blank" rel="noopener">Art Instagram</a>
+    <a href="https://www.tiktok.com/@inkandpinkstudios?is_from_webapp=1&amp;sender_device=pc" target="_blank" rel="noopener">Art TikTok</a>
+  </div>
+
+  ♡ Ink & Pink Studios · Designed by Victoria Moore ♡
+</footer>
+
+
+
+<script>
+
+// AI-assisted: Handles switching between the portfolio sections when a main navigation item is selected.
+function showPage(pageId, button) {
+
+  document.querySelectorAll('.page').forEach(page => {
+
+    page.classList.remove('active');
+
+  });
+
+
+
+  document.getElementById(pageId).classList.add('active');
+
+
+
+  document.querySelectorAll('.nav button').forEach(btn => {
+
+    btn.classList.remove('active');
+
+  });
+
+
+
+  if (button) {
+
+    button.classList.add('active');
+
+  } else {
+
+    const matchingButton = [...document.querySelectorAll('.nav button')]
+
+      .find(btn => btn.getAttribute('onclick').includes("'" + pageId + "'"));
+
+
+
+    if (matchingButton) matchingButton.classList.add('active');
+
+  }
+
+
+
+  const currentPage = document.getElementById(pageId);
+
+
+
+  if (currentPage) {
+
+    const subsections = currentPage.querySelectorAll('.subsection');
+
+
+
+    subsections.forEach((section,index) => {
+
+      section.hidden = index !== 0;
+
+    });
+
+
+
+    currentPage.querySelectorAll('.subnav button').forEach((btn,index) => {
+
+      btn.classList.toggle('active',index === 0);
+
+    });
+
+  }
+
+
+
+  window.scrollTo({top:0,behavior:'smooth'});
+
+}
+
+
+
+// AI-assisted: Handles switching between subsections, such as InDesign, Photoshop, and Illustrator.
+function showSubsection(sectionId, button) {
+
+  const currentPage = button.closest('.page');
+
+
+
+  currentPage.querySelectorAll('.subsection').forEach(section => {
+
+    section.hidden = true;
+
+  });
+
+
+
+  document.getElementById(sectionId).hidden = false;
+
+
+
+  currentPage.querySelectorAll('.subnav button').forEach(btn => {
+
+    btn.classList.remove('active');
+
+  });
+
+
+
+  button.classList.add('active');
+
+
+
+  window.scrollTo({top:0,behavior:'smooth'});
+
+}
+
+</script>
+
+
+
+</body>
+
+</html>
+
+
